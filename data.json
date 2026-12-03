@@ -1,15 +1,6 @@
 {
- "updated": "2026-12-02T01:01+00:00",
+ "updated": "2026-12-03T01:30+00:00",
  "events": [
-  {
-   "n": "Ro.Me Museum Exhibition",
-   "s": "2026-12-02",
-   "e": "2026-12-04",
-   "k": "fiera",
-   "i": "me",
-   "u": "https://www.fieraroma.it/evento/ro-me-museum-exhibition-2026/",
-   "src": "fieraroma.it"
-  },
   {
    "n": "EvooTrends",
    "s": "2026-12-11",
@@ -36,11 +27,6 @@
    "k": "concorso",
    "s": "2026-12-17",
    "e": "2026-12-17"
-  },
-  {
-   "t": "Concorso Allievi Marescialli Ispettori Specialisti Guardia di Finanza 2026 da 170 posti: Nomina e date delle prove",
-   "u": "https://www.concorsando.it/blog/concorso-allievi-marescialli-ispettori-specialisti-guardia-di-finanza-2026/",
-   "k": "concorso"
   }
  ]
 }
