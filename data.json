@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T03:51+00:00",
+ "updated": "2026-12-04T14:14+00:00",
  "events": [
   {
    "n": "EvooTrends",
@@ -17,6 +17,15 @@
    "k": "fiera",
    "i": "me",
    "u": "https://www.fieraroma.it/evento/roma-international-estetica-2027/",
+   "src": "fieraroma.it"
+  },
+  {
+   "n": "MotoDays",
+   "s": "2027-03-05",
+   "e": "2027-03-07",
+   "k": "fiera",
+   "i": "hi",
+   "u": "https://www.fieraroma.it/evento/motodays-2027/",
    "src": "fieraroma.it"
   }
  ],
