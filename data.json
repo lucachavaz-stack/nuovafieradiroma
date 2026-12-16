@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:20+00:00",
+ "updated": "2026-12-16T19:15+00:00",
  "events": [
   {
    "n": "Roma International Estetica 2027",
@@ -17,6 +17,33 @@
    "k": "fiera",
    "i": "hi",
    "u": "https://www.fieraroma.it/evento/motodays-2027/",
+   "src": "fieraroma.it"
+  },
+  {
+   "n": "Romics",
+   "s": "2027-04-08",
+   "e": "2027-04-11",
+   "k": "fiera",
+   "i": "hi",
+   "u": "https://www.fieraroma.it/evento/romics/",
+   "src": "fieraroma.it"
+  },
+  {
+   "n": "Codeway Expo",
+   "s": "2027-05-12",
+   "e": "2027-05-14",
+   "k": "fiera",
+   "i": "me",
+   "u": "https://www.fieraroma.it/evento/codeway-expo/",
+   "src": "fieraroma.it"
+  },
+  {
+   "n": "Romics",
+   "s": "2027-10-01",
+   "e": "2027-10-04",
+   "k": "fiera",
+   "i": "hi",
+   "u": "https://www.fieraroma.it/evento/romics-2/",
    "src": "fieraroma.it"
   }
  ],
