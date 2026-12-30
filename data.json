@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T04:43+00:00",
+ "updated": "2026-12-30T13:34+00:00",
  "events": [
   {
    "n": "Roma International Estetica 2027",
@@ -47,25 +47,5 @@
    "src": "fieraroma.it"
   }
  ],
- "leads": [
-  {
-   "t": "Concorso Ripam Unico Assistenti 3997 posti – Graduatorie finali di merito codici ECO ed INF",
-   "u": "https://www.concorsando.it/blog/concorso-ripam-unico-assistenti-2026/",
-   "k": "concorso"
-  },
-  {
-   "t": "Difesa, aggiornamento concorsi: cosa cambia tra dicembre 2026 e febbraio 2027",
-   "u": "https://www.concorsando.it/blog/difesa-aggiornamento-concorsi-tra-dicembre-2026-febbraio-2027/",
-   "k": "concorso",
-   "s": "2027-01-19",
-   "e": "2027-02-08"
-  },
-  {
-   "t": "Concorso Ministero della Difesa Assistenti RIPAM 2026 da 1100 posti – Date prove scritte a seguito della riapertura",
-   "u": "https://www.concorsando.it/blog/concorso-ministero-della-difesa-assistenti-ripam-2026/",
-   "k": "concorso",
-   "s": "2027-01-19",
-   "e": "2027-01-20"
-  }
- ]
+ "leads": []
 }
